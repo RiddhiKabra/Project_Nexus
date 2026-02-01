@@ -1,0 +1,27 @@
+<section class="dashBoard-header">
+    <h2>Financial Overview</h2>
+</section>
+<div class="account-grid">
+ @for (acc of accounts; track acc.id) {
+<div class="card" [class.frozen]="acc.status === 'frozen'">
+<div class="card-header">
+<span class="type">{{ acc.type }}</span>
+ @if (acc.status === 'frozen') {
+<span class="badge warning">Frozen</span>
+ } @else {
+<span class="badge success">Active</span>
+ }
+</div>
+      <div class="balance">
+        {{ acc.balance | currency:'USD' }}
+</div>
+<div class="footer">
+        {{ acc.accountNumber }}
+</div>
+</div>
+}
+ @empty {
+<p>No accounts found. Please contact the branch to open one.</p>
+}
+</div>
+ 

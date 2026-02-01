@@ -1,0 +1,28 @@
+.app-side-Bar {
+      width: 260px;
+      height: 100vh;
+      background: #1a1a2e; /* Deep Navy for Banking Theme */
+      color: white;
+      padding: 2rem;
+      position: fixed;
+      left: 0;
+      top: 0;
+ 
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #4ecca3;
+        margin-bottom: 3rem;
+      }
+ 
+      nav ul {
+        list-style: none;
+        padding: 0;
+        li {
+          padding: 1rem 0;
+          cursor: pointer;
+          transition: 0.3s;
+&:hover { color: #4ecca3; }
+        }
+      }
+    }

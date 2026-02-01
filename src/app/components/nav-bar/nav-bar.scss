@@ -1,0 +1,38 @@
+.app-nav-bar {
+ margin-left: 260px; /* Accounts for Sidebar width */
+      height: 70px;
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding:  4rem;
+
+      border-bottom: 1px solid #e0e0e0;
+ 
+      .avatar {
+
+        width: 35px;
+
+        height: 35px;
+
+        background: #4ecca3;
+
+        color: white;
+
+        border-radius: 50%;
+
+        display: inline-flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        margin-left: 10px;
+
+        font-weight: bold;
+
+      }
+
+    }
+
+ 
